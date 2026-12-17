@@ -3,10 +3,6 @@
 A fullscreen desktop launcher and dock for Windows built with Flutter. Aura Dock replaces the taskbar experience with an always-on-top glass panel: launch apps, search, run quick actions, and keep clock, weather and system widgets one keystroke away.
 
 
-## Screenshots
-
-![Aura Dock - desktop dock overlay](docs/screenshots/aura_dock.png)
-
 ## Features
 
 - **App grid & dock** — discovered installed applications with category tabs and search
