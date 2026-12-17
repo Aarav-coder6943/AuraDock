@@ -42,3 +42,7 @@ Aura_Dock/
 ## Status
 
 Early development — the core shell, app grid and panels work; expect rough edges.
+
+---
+
+**About the author:** I'm Aarav, a 15-year-old developer, and this project is one of my self-taught experiments. Found a bug or have an idea? Open an issue â€” I'd love to hear it.
